@@ -79,9 +79,6 @@ The main objective is to reduce manual intervention, improve irrigation efficien
 
 **Input Sensors → ESP32 Processing → LCD Display / Relay Control → Water Pump**
 
-## 📷 Circuit Diagram
-
-![Smart Farming System Circuit Diagram](Circuit-Diagram/smart-farming-circuit.png)
 
 ## 🚀 How to Run
 
@@ -112,6 +109,3 @@ Electronics and Telecommunication Engineering Student
 - GitHub: [ganeshhandore25](https://github.com/ganeshhandore25)
 - LinkedIn: [Ganesh Handore](https://linkedin.com/in/ganeshhandore)
 
-## 📄 License
-
-This project is licensed under the MIT License.
